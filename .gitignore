@@ -1,5 +1,6 @@
-# Whitelist ONLY the encrypted index.html and .nojekyll
+# Whitelist ONLY the encrypted index.html, version.json, and .nojekyll
 *
 !.gitignore
 !.nojekyll
 !index.html
+!version.json
